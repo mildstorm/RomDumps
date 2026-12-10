@@ -1,0 +1,6 @@
+# Photos contain GPS EXIF data - keep local only
+*.jpg
+*.jpeg
+*.JPG
+*.png
+*.heic
