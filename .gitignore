@@ -1,4 +1,4 @@
-# Photos contain GPS EXIF data - keep local only
+# Photos are kept local only
 *.jpg
 *.jpeg
 *.JPG
